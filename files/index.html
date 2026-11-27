@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroArmonía | Análisis de Regulación Emocional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="logo" href="#inicio">NeuroArmonía</a>
+        <ul class="nav-links">
+            <li><a href="#analizador">Analizador</a></li>
+            <li><a href="#fundamentos">Fundamentos</a></li>
+            <li><a href="#proyecto">Proyecto</a></li>
+            <li><a href="#playlist">Playlist</a></li>
+            <li><a href="#creditos">Créditos</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <svg class="hero-wave" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+            <path class="wave wave-a" d="M0 80 C 60 10, 120 150, 180 80 S 300 10, 360 80 S 480 150, 540 80 S 660 10, 720 80 S 840 150, 900 80 S 1020 10, 1080 80 S 1170 130, 1200 80"/>
+            <path class="wave wave-b" d="M0 80 C 100 40, 160 120, 260 80 S 420 40, 520 80 S 680 120, 780 80 S 940 40, 1040 80 S 1150 110, 1200 80"/>
+        </svg>
+        <div class="hero-inner">
+            <h1>Ciencia del sonido y regulación emocional</h1>
+            <p>Analiza tus archivos de audio para comprender cómo el ritmo (BPM) y la frecuencia (Hz) pueden relacionarse con tu sistema nervioso y tu estado de ánimo.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#analizador"><i class="fas fa-wave-square" aria-hidden="true"></i> Analizar una canción</a>
+                <a class="btn btn-ghost" href="#playlist"><i class="fas fa-headphones" aria-hidden="true"></i> Ver playlists</a>
+            </div>
+            <p class="hero-note">Tu audio se procesa en tu propio dispositivo. No se sube a ningún servidor.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- SECCIÓN DE CARGA Y ANÁLISIS DE AUDIO -->
+        <section class="card upload-card" id="analizador">
+            <h2>Analizador neuro-acústico</h2>
+            <p class="lead">Sube tu archivo (WAV o MP3) para obtener la frecuencia dominante y una estimación del pulso.</p>
+
+            <div class="upload-area">
+                <label for="audioInput" class="custom-file-upload">
+                    <i class="fas fa-file-audio" aria-hidden="true"></i> Seleccionar pista de audio
+                </label>
+                <input type="file" id="audioInput" accept="audio/*">
+                <span id="fileName">Ningún archivo seleccionado</span>
+            </div>
+
+            <div id="resultados" class="hidden">
+                <div class="metrics-grid">
+                    <div class="metric-box">
+                        <span class="metric-label">Ritmo estimado</span>
+                        <span class="metric-value"><span id="bpmValue">0</span> <small>BPM</small></span>
+                    </div>
+                    <div class="metric-box">
+                        <span class="metric-label">Frecuencia dominante</span>
+                        <span class="metric-value"><span id="freqValue">0</span> <small>Hz</small></span>
+                    </div>
+                </div>
+
+                <div id="veredictoCard" class="verdict-box">
+                    <h3 id="veredictoTitulo">Procesando datos...</h3>
+                    <p id="veredictoTexto">Esperando análisis...</p>
+                    <div class="suggestion-tag">
+                        <strong>Sugerencia terapéutica:</strong>
+                        <span id="sugerenciaUso">--</span>
+                    </div>
+                </div>
+                <p class="disclaimer">Interpretación orientativa con fines educativos. Los resultados son una estimación a partir de un fragmento de la pista y no constituyen un diagnóstico ni un tratamiento.</p>
+            </div>
+        </section>
+
+        <section class="note-band nota-explicativa">
+            <h3>Nota metodológica: ¿por qué varían los valores?</h3>
+            <p>La música es una combinación compleja de armónicos. El algoritmo analiza fragmentos estables para determinar la <strong>frecuencia dominante</strong> (el pico con mayor densidad energética en Hz) y la estimación temporal del ritmo (BPM). Dos fragmentos distintos de una misma canción pueden dar resultados diferentes.</p>
+        </section>
+
+        <!-- FUNDAMENTOS Y TABLAS -->
+        <section class="card table-section" id="fundamentos">
+            <h2>Fundamentos de resonancia biológica</h2>
+            <p class="lead intro-tabla">Relación entre la acústica del sonido y las respuestas neurofisiológicas del organismo.</p>
+
+            <h3>Espectro de frecuencias (Hz)</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rango</th>
+                            <th>Nombre técnico</th>
+                            <th>Impacto fisiológico</th>
+                            <th>Sincronización cerebral</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>20 - 100 Hz</strong></td>
+                            <td>Sub-graves</td>
+                            <td>Percepción somática y muscular. Facilita la enraización.</td>
+                            <td><span class="badge badge-delta">Ondas Delta (Sueño)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>100 - 400 Hz</strong></td>
+                            <td>Rango terapéutico</td>
+                            <td>Resonancia con el nervio vago y reducción de cortisol.</td>
+                            <td><span class="badge badge-theta">Ondas Theta (Calma)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>400 - 2000 Hz</strong></td>
+                            <td>Medios / Vocales</td>
+                            <td>Frecuencias del habla que estimulan la comunicación.</td>
+                            <td><span class="badge badge-alfa">Ondas Alfa (Atención)</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>&gt; 2000 Hz</strong></td>
+                            <td>Agudos</td>
+                            <td>Brillo armónico. En exceso produce fatiga o sobreestimulación.</td>
+                            <td><span class="badge badge-gamma">Beta / Gamma (Alerta)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 class="table-gap">Ritmos, pulsos y arrastre (BPM)</h3>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rango BPM</th>
+                            <th>Estado mental</th>
+                            <th>Reacción neuro-vegetativa</th>
+                            <th>Modo de sincronización</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>40 - 60 BPM</strong></td>
+                            <td>Sanación / Reposo</td>
+                            <td>Desaceleración respiratoria y bradicardia leve.</td>
+                            <td>Reposo profundo y trance.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>60 - 80 BPM</strong></td>
+                            <td>Relajación activa</td>
+                            <td>Sincronización con el corazón en reposo. Activa sistema parasimpático.</td>
+                            <td>Coherencia cardíaca y digestión.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>80 - 110 BPM</strong></td>
+                            <td>Concentración</td>
+                            <td>Enfoque sostenido sin activación de estrés oxidativo.</td>
+                            <td>Estado de flujo productivo.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>&gt; 120 BPM</strong></td>
+                            <td>Estimulación motora</td>
+                            <td>Liberación de adrenalina y dopamina. Prepara para la acción.</td>
+                            <td>Activación simpática y energía.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE INFORMACIÓN COMPLEMENTARIA -->
+        <section class="info-grid">
+            <div class="info-item tone-lilac">
+                <h3>Ritmos isocrónicos</h3>
+                <p>Pulsos de un solo tono que se encienden y apagan rápidamente. Ayudan a que las ondas cerebrales se sincronicen (<em>entrainment</em>) para inducir estados específicos de enfoque o meditación.</p>
+            </div>
+            <div class="info-item tone-peach">
+                <h3>Rechazo auditivo</h3>
+                <p>El sistema límbico interpreta estructuras disonantes o ritmos caóticos como señales de riesgo biológico, elevando de forma automática los niveles de alerta corporal.</p>
+            </div>
+            <div class="info-item tone-mint">
+                <h3>Por qué no toda frecuencia “relajante” relaja</h3>
+                <p>Un sonido grave, agudo o repetitivo puede abrumar a algunas personas en lugar de calmarlas. El efecto depende del volumen, del tempo, del gusto personal y del momento emocional de quien escucha.</p>
+            </div>
+            <div class="info-item tone-sky">
+                <h3>Qué dice la evidencia</h3>
+                <p>Hay estudios sobre frecuencias como 432 Hz y 528 Hz, pero son pilotos pequeños y sus resultados no son concluyentes. Por eso NeuroArmonía presenta estas ideas como orientación y no como tratamiento.</p>
+            </div>
+        </section>
+
+        <!-- PROYECTO -->
+        <section class="project" id="proyecto">
+            <h2>Sobre el proyecto</h2>
+            <p class="lead">NeuroArmonía es una página informativa e interactiva que da a conocer cómo las frecuencias sonoras y los ritmos musicales (BPM) pueden relacionarse con el estado de ánimo y el bienestar emocional. Permite analizar canciones propias y ofrece una interpretación orientativa sobre su posible uso: relajarse, descansar, dormir o hacer ejercicio.</p>
+
+            <h3>Cómo se probó</h3>
+            <div class="phases">
+                <article class="phase">
+                    <h4>Primera fase: investigación y pruebas</h4>
+                    <p class="phase-figure"><strong>10</strong> participantes de 18 a 55 años</p>
+                    <p>Escucharon pistas seleccionadas según las frecuencias de las fuentes consultadas. Todos reportaron sensaciones de relajación y tranquilidad, y 2 de los 10 llegaron a sentir sueño.</p>
+                </article>
+                <article class="phase">
+                    <h4>Segunda fase: uso de la plataforma</h4>
+                    <p class="phase-figure"><strong>55</strong> usuarios</p>
+                    <p>Ingresaron sus propias canciones para conocer su frecuencia y BPM. Mostraron sorpresa e interés, y propusieron playlists por estado de ánimo y mejoras de diseño.</p>
+                </article>
+            </div>
+            <p class="disclaimer">Los resultados reflejan percepciones individuales de una muestra pequeña. No son una comprobación clínica de los efectos de las frecuencias musicales.</p>
+
+            <h3> ¿Por qué la frecuencia influye en mi estado emocional?</h3>
+            <ul class="improve-list">
+                <li>Porque el sonido no solo se escucha: se convierte en impulsos eléctricos que viajan directo desde tus oídos hacia las áreas del cerebro que regulan tus emociones y tu nivel de alerta.La frecuencia medida en hercios o (Hz) define qué tan grave o agudo es un sonido, y tu sistema nervioso reacciona de forma distinta ante cada rango:.</li>
+                <li>Frecuencias graves y suaves: Suelen percibirse como más estables y envolventes, ayudando a bajar la tensión y a favorecer la calma.</li>
+                <li>Frecuencias muy agudas o intensas: Tienden a mantener al cerebro en estado de alerta; si son bruscas o sostenidas, pueden generar cansancio o estrés.</li>
+                <li>El equilibrio completo: La frecuencia actúa en conjunto con el ritmo (BPM) y tus gustos personales. Entender qué frecuencias predominan en tu música te permite elegir de forma consciente lo que mejor acompaña tu estado de ánimo.</li>
+            </ul>
+
+            <h3>Planteamiento de la investigación</h3>
+            <dl class="hex">
+                <div><dt>Problema</dt><dd>Faltan herramientas accesibles de análisis sonoro y hay desconocimiento técnico de la psicoacústica para la autorregulación emocional.</dd></div>
+                <div><dt>Pregunta</dt><dd>¿Cómo influye una plataforma web interactiva de frecuencias (Hz) y tempo (BPM) en la autorregulación emocional de adultos jóvenes?</dd></div>
+                <div><dt>Objetivo general</dt><dd>Desarrollar una plataforma web basada en psicoacústica y DSP que facilite la autorregulación emocional mediante análisis y recomendaciones sonoras.</dd></div>
+                <div><dt>Método</dt><dd>Aplicada (solución tecnológica), cuantitativa (datos en Hz/BPM y escalas de estrés) y correlacional/experimental.</dd></div>
+                <div><dt>Instrumentos</dt><dd>Analizador DSP (Web Audio API), cuestionarios de diagnóstico de campo y pruebas A/B con escenarios anímicos.</dd></div>
+                <div><dt>Resultados</dt><dd>Validación positiva de la hipótesis acústica, procesamiento 100% local en el cliente y sensación de seguridad y entendimiento del proceso emocional tras escuchar la pista.</dd></div>
+            </dl>
+
+            <h3>Fuentes consultadas</h3>
+            <ul class="sources">
+                <li>Akimoto, K., Hu, A., Yamaguchi, T., &amp; Kobayashi, H. (2018). Effect of 528 Hz music on the endocrine system and autonomic nervous system. <em>Health, 10</em>(9), 1159–1170. <a href="https://doi.org/10.4236/health.2018.109088" target="_blank" rel="noopener noreferrer">doi.org/10.4236/health.2018.109088</a></li>
+                <li>Basu, S., &amp; Banerjee, B. (2023). Potential of binaural beats intervention for improving memory and attention. <em>Psychological Research, 87</em>(4), 951–963. <a href="https://doi.org/10.1007/s00426-022-01706-7" target="_blank" rel="noopener noreferrer">doi.org/10.1007/s00426-022-01706-7</a></li>
+                <li>Bernardi, L., Porta, C., &amp; Sleight, P. (2006). Cardiovascular, cerebrovascular, and respiratory changes induced by different types of music. <em>Heart, 92</em>(4), 445–452. <a href="https://doi.org/10.1136/hrt.2005.064600" target="_blank" rel="noopener noreferrer">doi.org/10.1136/hrt.2005.064600</a></li>
+                <li>Calamassi, D., &amp; Pomponi, G. P. (2019). Music tuned to 440 Hz versus 432 Hz and the health effects: A double-blind cross-over pilot study. <em>Explore, 15</em>(4), 283–290. <a href="https://doi.org/10.1016/j.explore.2019.04.001" target="_blank" rel="noopener noreferrer">doi.org/10.1016/j.explore.2019.04.001</a></li>
+            </ul>
+        </section>
+
+        <!-- PLAYLIST -->
+        <section class="card playlist-card" id="playlist">
+            <h2>Playlists para regular tu ansiedad y tu estado emocional</h2>
+            <p class="lead">Elige una categoría según cómo te sientes. Son sugerencias de escucha, no un tratamiento: si la ansiedad es intensa o frecuente, busca apoyo profesional.</p>
+            <div class="playlist-tabs" id="playlistTabs" role="group" aria-label="Categorías de playlist"></div>
+            <p class="playlist-info" id="playlistInfo"></p>
+            <ul class="track-list" id="playlistList"></ul>
+            <p class="edit-hint"> Las canciones se Irán actualizando conforme pasa el tiempo. <code>playlist.js</code>.</p>
+        </section>
+
+        <!-- CRÉDITOS -->
+        <section class="credits" id="creditos">
+            <h2>Créditos</h2>
+            <div class="credits-grid">
+                <!-- Para agregar el escudo de la universidad, coloca la imagen en esta carpeta
+                     y reemplaza este bloque por: <img src="escudo.png" alt="Escudo de la Universidad Autónoma de Nayarit"> -->
+                <div class="credit-main">
+                    <p class="credit-role">Autora y desarrolladora</p>
+                    <p class="credit-name">Jazmin Antonia Rojano Mejía</p>
+                    <p>Diseño, programación e investigación de NeuroArmonía.</p>
+                </div>
+                <dl class="credit-data">
+                    <div><dt>Materia</dt><dd>Proyecto Profesionalizante Avanzado</dd></div>
+                    <div><dt>Docente</dt><dd>Ángel Armando Benítez Carrazco</dd></div>
+                    <div><dt>Institución</dt><dd>Universidad Autónoma de Nayarit</dd></div>
+                    <div><dt>Unidad académica</dt><dd>Unidad Académica de Economía</dd></div>
+                    <div><dt>Carrera</dt><dd>Sistemas Computacionales, noveno semestre</dd></div>
+                    <div><dt>Tecnologías</dt><dd>HTML, CSS, JavaScript y Web Audio API</dd></div>
+                    <div><dt>Año</dt><dd>2026</dd></div>
+                </dl>
+            </div>
+            <p class="disclaimer">NeuroArmonía es un proyecto académico con fines informativos y educativos. No sustituye la atención de profesionales de la salud mental.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>NeuroArmonía · Universidad Autónoma de Nayarit · 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="playlist.js"></script>
+</body>
+</html>
